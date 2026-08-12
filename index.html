@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Thực đơn — Cơm Niêu Ngói Xưa Hồng Tiến</title>
+<meta name="description" content="Thực đơn Cơm Niêu Ngói Xưa — cơm niêu, canh quê, lươn, ếch, đặc sản đồng quê tại Hồng Tiến, Long Biên, Hà Nội.">
+<meta name="theme-color" content="#4A2418">
+<meta property="og:type" content="restaurant.menu">
+<meta property="og:title" content="Thực đơn — Cơm Niêu Ngói Xưa Hồng Tiến">
+<meta property="og:description" content="Thực đơn Cơm Niêu Ngói Xưa — cơm niêu, canh quê, lươn, ếch, đặc sản đồng quê tại Hồng Tiến, Long Biên, Hà Nội.">
+<meta property="og:image" content="pages/w1400/01.webp">
+<link rel="preload" as="image" href="pages/w800/01.webp"
+      imagesrcset="pages/w800/01.webp 800w, pages/w1400/01.webp 1400w" imagesizes="(max-width: 940px) 100vw, 900px" fetchpriority="high">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --ink:#3A1B12; --ink-2:#4A2418; --paper:#F6E4C4;
+  --ochre:#DD9F40; --ochre-hi:#EBB258; --brick:#8C3A22;
+  --line:rgba(246,228,196,.16);
+  --sans:"Segoe UI",Roboto,-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;
+}
+html{scroll-behavior:smooth;scroll-padding-top:52px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ink);color:var(--paper);font-family:var(--sans);
+  -webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--ochre-hi);outline-offset:3px}
+
+#bar{position:fixed;inset:0 auto auto 0;height:2px;width:0;background:var(--ochre);
+  z-index:60;transition:width .1s linear}
+
+header{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:12px;
+  padding:10px 16px;background:rgba(58,27,18,.86);
+  -webkit-backdrop-filter:saturate(160%) blur(12px);backdrop-filter:saturate(160%) blur(12px);
+  border-bottom:1px solid var(--line)}
+.mark{font-size:14px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;
+  white-space:nowrap;color:var(--ochre-hi)}
+.mark span{display:block;font-size:9px;letter-spacing:.2em;opacity:.6;font-weight:400;
+  margin-top:2px;color:var(--paper);text-transform:none}
+#count{margin-left:auto;font-variant-numeric:tabular-nums;font-size:12px;letter-spacing:.08em;
+  opacity:.6;white-space:nowrap}
+
+nav{position:sticky;top:52px;z-index:49;display:flex;gap:6px;overflow-x:auto;
+  padding:8px 16px;background:rgba(58,27,18,.86);
+  -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav::-webkit-scrollbar{display:none}
+nav a{flex:0 0 auto;font-size:12px;letter-spacing:.03em;padding:6px 12px;border-radius:999px;
+  border:1px solid var(--line);opacity:.75;transition:opacity .2s,border-color .2s,background .2s}
+nav a:hover,nav a:focus-visible{opacity:1;border-color:var(--ochre);
+  background:rgba(221,159,64,.18)}
+
+main{max-width:900px;margin:0 auto;padding:0 0 calc(56px + env(safe-area-inset-bottom) + 24px)}
+.pg{margin:0;background-size:cover;background-position:center;background-color:var(--ink-2)}
+.pg + .pg{margin-top:10px}
+.pg img{display:block;width:100%;height:auto;opacity:0;transition:opacity .45s ease}
+.pg img.on{opacity:1}
+@media (min-width:940px){
+  main{padding:20px 0 40px}
+  .pg{border-radius:3px;overflow:hidden}
+  .pg + .pg{margin-top:20px}
+}
+
+footer{max-width:900px;margin:0 auto;padding:26px 20px 8px;text-align:center;
+  font-size:12.5px;line-height:1.85;opacity:.62}
+footer strong{display:block;font-size:13px;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--ochre-hi);opacity:.9;margin-bottom:6px}
+
+.cta{position:fixed;left:0;right:0;bottom:0;z-index:55;display:flex;gap:10px;
+  padding:8px 14px calc(8px + env(safe-area-inset-bottom));
+  background:rgba(58,27,18,.93);
+  -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
+  border-top:1px solid var(--line)}
+.cta a{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;height:44px;
+  border-radius:999px;font-size:14.5px;font-weight:600;letter-spacing:.02em;
+  transition:transform .15s ease,background .2s ease}
+.cta a:active{transform:scale(.975)}
+.book{background:var(--brick);color:#FFF4E2}
+.book:hover{background:#A34428}
+.msg{border:1px solid rgba(246,228,196,.45);color:var(--paper)}
+.msg:hover{background:rgba(246,228,196,.12)}
+.cta svg{width:17px;height:17px;flex:0 0 auto;fill:currentColor}
+@media (min-width:940px){
+  .cta{left:auto;right:24px;bottom:24px;width:auto;flex-direction:column;padding:0;
+    background:none;backdrop-filter:none;border:0}
+  .cta a{width:176px;height:46px;box-shadow:0 6px 24px rgba(0,0,0,.45)}
+  .msg{background:rgba(58,27,18,.94)}
+  main{padding-bottom:40px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{transition-duration:.01ms !important}
+}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+
+<header>
+  <div class="mark">Cơm Niêu Ngói Xưa<span>Đượm đà mạ nấu</span></div>
+  <div id="count">01 / 22</div>
+</header>
+
+<nav aria-label="Chương mục thực đơn"><a href="#s1">Mở đầu</a><a href="#s3">Signature</a><a href="#s5">Ăn chơi</a><a href="#s7">Gỏi</a><a href="#s9">Ăn nhẹ</a><a href="#s11">Ngon đãi khách</a><a href="#s13">Lẩu / Um</a><a href="#s15">Cơm</a><a href="#s16">Canh</a><a href="#s18">Mặn</a><a href="#s19">Rau</a><a href="#s20">Đồ uống</a><a href="#s22">Liên hệ</a></nav>
+
+<main id="menu">
+<figure class="pg" id="s1" data-page="1" style="background-image:url(data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAQBACdASoUACAAPwFur1CrJiQjsBgIAWAgCUAXYj/8A9D/YYmxL3qKwAD+UKaHogk/wnXb40bcAqJ/QreVyrX0CqXVlquky8GducRMzy9zCAbGfAFj/4YYmnPgAA==)"><img src="pages/w800/01.webp" srcset="pages/w800/01.webp 800w, pages/w1400/01.webp 1400w" sizes="(max-width: 940px) 100vw, 900px" width="1400" height="2210" loading="eager" fetchpriority="high" decoding="sync" alt="Thực đơn Cơm Niêu Ngói Xưa — trang 1"></figure>
+<figure class="pg" data-page="2" style="background-image:url(data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAAAwAwCdASoUACAAPwFurk6rJqQiMAgBYCAJZQC2yC04EhzAAP7tw97ThKVJkiSi/W+GI7YjDW52RrNVa9CR7C79pSxJ9GmZ1s8w7R6VEY8nBTktAqKGsyjHHh65FjaNK2ehX4TMgAA=)"><img src="pages/w800/02.webp" srcset="pages/w800/02.webp 800w, pages/w1400/02.webp 1400w" sizes="(max-width: 940px) 100vw, 900px" width="1400" height="2210" loading="eager" fetchpriority="high" decoding="sync" alt="Thực đơn Cơm Niêu Ngói Xưa — trang 2"></figure>
+<figure class="pg" id="s3" data-page="3" style="background-image:url(data:image/webp;base64,UklGRvoAAABXRUJQVlA4IO4AAADQBQCdASoUACAAPwFqrE8rJiQiMAgBYCAJYgCo9mwHW3QbTeOlJliZJp7TZIimgPIIsxTB0/zAAP7fGf13Jp3HHfTc814QREXywI6kORRwUEVCoP/Rw80KmpNrRI4kQfhUSkt2lNIkGAN70RiicUX7QLGTIupr2og1KfZHXiYQ382z7cicnkV17ig6F7wL4woPPl8IHSZTSU4kfJjs1BDEWLuhnqTZX9l1WbZdSXoNSIU8LCN1dcJXE1NFKEHX6GwBqUqJi/RlQFmbRsD8uG71FWSLF7sEoIURpjfgnQa0a5nUH3ROJDgVtAEkAAAA)"><img src="pages/w800/03.webp" srcset="pages/w800/03.webp 800w, pages/w1400/03.webp 1400w" sizes="(max-width: 940px) 100vw, 900px" width="1400" height="2210" loading="lazy" decoding="async" alt="Thực đơn Cơm Niêu Ngói Xưa — trang 3"></figure>
+<figure class="pg" data-page="4" style="background-image:url(data:image/webp;base64,UklGRgYBAABXRUJQVlA4IPoAAABwBgCdASoUACAAPwFwrlCrJqQisBgIAWAgCWQAnTM5eoCqaDfOnMdh2sATTfrUPBYbuh6U8376loNKilAA/t8aH492JKopNpyqj5w59rfXtP0VuCiFXQbE3ZG+0qI2U9auCrObvXHp0TPbymkewpguBMLoKFCObbvmAloeBlLrLmPLHsYM3TsljkgtEBuxNqsmmyhBi6FUanhJW6F5SNnd8hRDzTOz9Iwnbnlie9ypEMP8D8yKrcGpvU0JTX07mhS9ubRBEYnk5dl/0hal52/2rOwPojyQmnnAGMNVMG3MaKyyrXACLGufTJeITK0coUUIFKNs/J4jgAAA)"><img src="pages/w800/04.webp" srcset="pages/w800/04.webp 800w, pages/w1400/04.webp 1400w" sizes="(max-width: 940px) 100vw, 900px" width="1400" height="2210" loading="lazy" decoding="async" alt="Thực đơn Cơm Niêu Ngói Xưa — trang 4"></figure>
+<figure class="pg" id="s5" data-page="5" style="background-image:url(data:image/webp;base64,UklGRvwAAABXRUJQVlA4IPAAAADQBACdASoUACAAPwFsrU8rJiQiMAgBYCAJQAFgBFFC/MZIodz1IQuOTBOsHeCgQAD+3xomMwuXihR10z1XYTn8LRTeHqB0zBG4d9f5iudtfGopgVk3Rq+XQQ8ucDZiXuhYrMD1CI4z/oaZd4L52PcHhxTwzWi9FEujVCnBNMut8eX9S35aPVSLNqNSx0C1mDP1wpxoQogQc3o5bUpOTSpaukgqzqxyK65qsKcv5nhnQuOaxkUMn6jFXSdlA2dwxmSOqVKbPdunIVlISIwwS9Lcn3CsqTSlJ9n6Yk4Erp+h6YJaMwFcbzOB/sJBhgAagAA=)"><img src="pages/w800/05.webp" srcset="pages/w800/05.webp 800w, pages/w1400/05.webp 1400w" sizes="(max-width: 940px) 100vw, 900px" width="1400" height="2210" loading="lazy" decoding="async" alt="Thực đơn Cơm Niêu Ngói Xưa — trang 5"></figure>
+<figure class="pg" data-page="6" style="background-image:url(data:image/webp;base64,UklGRvgAAABXRUJQVlA4IOwAAAAQBgCdASoUACAAPwFyrlCrJyQisBgIAWAgCWYAwzgIEeB7xmYBxEN9O0Z3bBuoyRS/0/CPVpZll8AA/uqlxAmqtIeSBlhYuVpyHZ0hZKPvXo78PJv50VKFdbv8Yyob0jCqPR7t32xhblByEu2BAyDdJdLkNOx8pWwK8ecYpnN65F61q/tU8PNaxQHok8Kvc121BXn/mxeWIiNhEawTzuuTU+Xez61iKZ5NKYhF1MHMynxdEBkHsKoI95jNye8gUeeCYEgzUvtX3RhNM1P/QKa0slPallvuY9xJxH7F94dPzfeuIuq7fC+3d6AAAA==)"><img src="pages/w800/06.webp" srcset="pages/w800/06.webp 800w, pages/w1400/06.webp 1400w" sizes="(max-width: 940px) 100vw, 900px" width="1400" height="2210" loading="lazy" decoding="async" alt="Thực đơn Cơm Niêu Ngói Xưa — trang 6"></figure>
+<figure class="pg" id="s7" data-page="7" style="background-image:url(data:image/webp;base64,UklGRvwAAABXRUJQVlA4IPAAAACQBQCdASoUACAAPwFsrU6rJiQiMAgBYCAJQBdmbOVTaTGyV/n/eOe8L2sia0kz/JNJq9AHTAD+3xtD+3i72LKv30jUXxuw5zwQxptKK+r4wVRuzLSLCIjVuev1y21xikEF8Ryry/BdPRhSgQMjj8y1yuux8bA2Sp3V11sq8DV/aZ5XIXAfDrj0BotfD+fmXvu8afUvEe+5fjtk+ANMV9y8qCvsMIEdV96N0eXR6+DFun0SoSRicPvZ9S9R2dZ6xDwi+0K4gtu2JpP92m1segpwRbCj+cOGK3zd9r2pQwBtK61zm4KOmmjlU9rNy096AAA=)"><img src="pages/w800/07.webp" srcset="pages/w800/07.webp 800w, pages/w1400/07.webp 1400w" sizes="(max-width: 940px) 100vw, 900px" width="1400" height="2210" loading="lazy" decoding="async" alt="Thực đơn Cơm Niêu Ngói Xưa — trang 7"></figure>
+<figure class="pg" data-page="8" style="background-image:url(data:image/webp;base64,UklGRvQAAABXRUJQVlA4IOgAAACwBQCdASoUACAAPwFwr1CrJiQisBgIAWAgCWIAvzmLuGQO2Gv+KgRB4jaw4tUpx6APEJ9YjQAA/t8ahYb5ugzVGQvrSWxQGPUnCyPFiBnbN1iLJYwsm+oHIAkOyGqlYL6a4wf+6ItAP8onWrTw4o3tbYq45UUXYGk8gz2VxN921vX+8OjMZAivsGfIT0gPlK+UoqaMWvHGiiW40b+NzDP9hq+HCMk9h8d24jCg0KUemzBEx5yaFO8LX53uZq/lDXqqyYPkJM1JO44biSg9US+MwhSNcyH8Ysk0o1eiHqY/+L0390D/VfAA)"><img src="pages/w800/08.webp" srcset="pages/w800/08.webp 800w, pages/w1400/08.webp 1400w" sizes="(max-width: 940px) 100vw, 900px" width="1400" height="2210" loading="lazy" decoding="async" alt="Thực đơn Cơm Niêu Ngói Xưa — trang 8"></figure>
+<figure class="pg" id="s9" data-page="9" style="background-image:url(data:image/webp;base64,UklGRvwAAABXRUJQVlA4IPAAAABQBQCdASoUACAAPwFur1CrJiQisBgIAWAgCWIAA+bxBpYxC5htByVGXPtxg8373LLHNqwA/t8aJjMegNi5y1JD/M9G1Y4SZq5xjNrsgYK6kemoLJHwWp6lzXMEb+R26tBdl64y7P9zd7r4xDUuajaJt0XqpO89awDT9A6wfLXRh3vbScYUNPrmP+sV6M8ouuNebPebtwTVbeXmY9u7WcqNUGKXR0LbIOtpSfBn7malg+t1Pjn/kOe737FUAZJ3h90JJaQkpvi9WqohEuAyW1XwMhIF0eBpVdR/3KAQ4GgDl/JjQI4d9F5VmRrEMoyAAAA=)"><img src="pages/w800/09.webp" srcset="pages/w800/09.webp 800w, pages/w1400/09.webp 1400w" sizes="(max-width: 940px) 100vw, 900px" width="1400" height="2210" loading="lazy" decoding="async" alt="Thực đơn Cơm Niêu Ngói Xưa — trang 9"></figure>
+<figure class="pg" data-page="10" style="background-image:url(data:image/webp;base64,UklGRvAAAABXRUJQVlA4IOQAAACwBQCdASoUACAAPwFyrlCrJyQisBgIAWAgCUAW2TuBcFlano9nhknsyZiAAidnzXmHjZqHBsAA/uqlxwWXffc6eJgBqw/TE5yOp79vFPwi2FXnYEOdC837yITWnuB9HAJlZVW3smC1xPEUXKY+vtAyFlVKi9JdLkMqKfMn4uNwWbVw/l/Y+SxA6CwRDtdpb/l4BwkIkyV5iWFIK83Hv3LpCfQrMpBV2DMTKDf0cMk9oTH6/QS0pPTKkgztduupBW97FcD9+g6dUId7/du/vNVcfMLBGmEQIVUNwRRPGI+OITslMAA=)"><img src="pages/w800/10.webp" srcset="pages/w800/10.webp 800w, pages/w1400/10.webp 1400w" sizes="(max-width: 940px) 100vw, 900px" width="1400" height="2210" loading="lazy" decoding="async" alt="Thực đơn Cơm Niêu Ngói Xưa — trang 10"></figure>
+<figure class="pg" id="s11" data-page="11" style="background-image:url(data:image/webp;base64,UklGRvQAAABXRUJQVlA4IOgAAACQBQCdASoUACAAPwFurk6rJqQiMAgBYCAJZgC/OYxO32SvXwpqgwxuodOdx1ej+zu12760AAD+3xnPnYmV8uyIbucTDKuSML+kIcfKLmCUP529GIsb83J0otb1VzHVSFJEfgdBFfXH16S6XIaMisRHqLem277KqPjwf9N9z2dk+NK1CtIuRz1W9FxHmO7watnpqy4bv69NQ64P6R1yYiKZRWaB+qJKdDWJz56bph7zBTS2SvAw2eHRND0u301emko/RNbA2XEvgCQ/XMd3SbE5BkA4MuZA8lXt9VJ1yhnpKhTbEJ7OqAAA)"><img src="pages/w800/11.webp" srcset="pages/w800/11.webp 800w, pages/w1400/11.webp 1400w" sizes="(max-width: 940px) 100vw, 900px" width="1400" height="2210" loading="lazy" decoding="async" alt="Thực đơn Cơm Niêu Ngói Xưa — trang 11"></figure>
+<figure class="pg" data-page="12" style="background-image:url(data:image/webp;base64,UklGRtoAAABXRUJQVlA4IM4AAAAwBQCdASoUACAAPwFurk8rJqQiMAgBYCAJQBYd0yWfEF/oXm5SZV3nkmDlYILIOYxZwAD+3xnlWH01QaTrOswoBmRQNgPHQedci39H3TU5eOPrJafDsWXuNKYzR68vvWmK1ugyZD31vZzBjKgDnclAnIuGMDbpnD6bqnaJjz4CE1WJgCtmfzY28tgxDfMtJQJ9CR+6itYi6YYw/s+HbxSu8Qr5tzdO/vBECVvByluQELoRQY6p2/CkdSfFGP/T5b1IdCYhhyvySBhkk8AAAA==)"><img src="pages/w800/12.webp" srcset="pages/w800/12.webp 800w, pages/w1400/12.webp 1400w" sizes="(max-width: 940px) 100vw, 900px" width="1400" height="2210" loading="lazy" decoding="async" alt="Thực đơn Cơm Niêu Ngói Xưa — trang 12"></figure>
+<figure class="pg" id="s13" data-page="13" style="background-image:url(data:image/webp;base64,UklGRvIAAABXRUJQVlA4IOYAAACQBQCdASoUACAAPwFurk8rJqQiMAgBYCAJQAXf+LZtb4p13Jc4h/4qAhumdU4mio6nvBn5QAD+3xojj36WD+p80vjXSWop69/M3FRJod2C7z15/fo3zG72IRUjWxeGgEBWcFZNnLP3KAz9C82Ek8QbC8hIdqKa/+BVmtDHNfdBYY7ydO/7psiK9JXZ+6BdiYP7g2XB8Fs8MQd1fkN2MhB8DedclXg01V8HtjXZwk3pw6DzgOMWpfWIVhmDo6DbGfdQBMtnaHU4s/USn16M1J+B/tVMT1/RRVkHJatnl3Sn/gscwiQAAA==)"><img src="pages/w800/13.webp" srcset="pages/w800/13.webp 800w, pages/w1400/13.webp 1400w" sizes="(max-width: 940px) 100vw, 900px" width="1400" height="2210" loading="lazy" decoding="async" alt="Thực đơn Cơm Niêu Ngói Xưa — trang 13"></figure>
+<figure class="pg" data-page="14" style="background-image:url(data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAABQBQCdASoUACAAPwFysFIrJqSiqAqpYCAJQBYj2YA1NcusQc9f0N9hUsRmS+nvkXj8cAAA/t8a+ddR5BuQF/fApjuj2J+i6eHdo+LeYhBztB34sSfpLmZUtorIBCLrAR4icUKnUz05MngrqupyA7arZVZm3vIo4rs3tlzFLWvWFPq5HjJEr/k/o68YXnbb5pM19VSEkRrVYZRCiGmbWcBxpLj5MAAA)"><img src="pages/w800/14.webp" srcset="pages/w800/14.webp 800w, pages/w1400/14.webp 1400w" sizes="(max-width: 940px) 100vw, 900px" width="1400" height="2210" loading="lazy" decoding="async" alt="Thực đơn Cơm Niêu Ngói Xưa — trang 14"></figure>
+<figure class="pg" id="s15" data-page="15" style="background-image:url(data:image/webp;base64,UklGRuYAAABXRUJQVlA4INoAAABwBQCdASoUACAAPwFosFErJSSisBgIAWAgCWYAsO2NDGTSPAOcq8e1cZZfpu/B/YpyksIAAP7fG3EgDarZ25veerXsHGPsRO0R/EsLusZQd9eqTke/4mahIW+tdx6VzKi3iTSYBmBc0a1pGsyTshxI+vRml3ikN6dOKwHh7u5fSXupHT5/mWJEalp7XdQAPUxYoyQwCb86q1oVuSCf/UbLNoffY+APsE3XTiSwJcw2xUHMmKreeT934r9zLlF26VxzifulLympusQtFdVy0dGjBuXI8EY0FJ4AAA==)"><img src="pages/w800/15.webp" srcset="pages/w800/15.webp 800w, pages/w1400/15.webp 1400w" sizes="(max-width: 940px) 100vw, 900px" width="1400" height="2210" loading="lazy" decoding="async" alt="Thực đơn Cơm Niêu Ngói Xưa — trang 15"></figure>
+<figure class="pg" id="s16" data-page="16" style="background-image:url(data:image/webp;base64,UklGRvYAAABXRUJQVlA4IOoAAAAQBgCdASoUACAAPwFsrU6rJiQiMAgBYCAJYwC/U1/Gk4YVZ2aCRg4tN9P+W6j//8bEPj9E0FLPv84A/t8a2xbqzgh9XsLzGa4nsNvhM4XR8EmT0fw53fUubklHnBjc2PVV/jgWbG/tGcvW/EYaNQm6tIB5IcvKqJtTZn/+qQuLq+623M0XbpPNThGTr2cPMloxTxo8Gl8F5UCVqJqKJrVK+Hdsb5T314EqTjKhm2aE6EZXA8Gk/3KuY5fgpgzqHWkKdiD1c85JpDe3+RnWEDd/L0qymPuq88qxrgfcD26IqaNY/KAfgMUAAAA=)"><img src="pages/w800/16.webp" srcset="pages/w800/16.webp 800w, pages/w1400/16.webp 1400w" sizes="(max-width: 940px) 100vw, 900px" width="1400" height="2210" loading="lazy" decoding="async" alt="Thực đơn Cơm Niêu Ngói Xưa — trang 16"></figure>
+<figure class="pg" data-page="17" style="background-image:url(data:image/webp;base64,UklGRv4AAABXRUJQVlA4IPIAAABwBQCdASoUACAAPwFsrU6rJiQiMAgBYCAJYwCw7YzaySh/i0lanvJANWIvicRgO9VbAa/oAP7fG1GdtnpY5+ZUHlx9uWmpB37JRR/2piEm2P+JWV7bvv+oi3XHZgn0uqSd+1mOTA28QuT9Lv8fbCbaI03bF22xD11l92BgVdDy+aN2or8CkZtr36ixvXydANeAfQ3Cu/2zoAr48GAM2Ip9EEYLfjRrKibjZ/0KsmE2//iH6v1cBAhyWoz7Aovio1Z8spIn4tTtI6X/dd17SG2B0JtmI+Gnici/FBF4TTL+8OSBR8l1rt7yHWaCcJU8/esAAA==)"><img src="pages/w800/17.webp" srcset="pages/w800/17.webp 800w, pages/w1400/17.webp 1400w" sizes="(max-width: 940px) 100vw, 900px" width="1400" height="2210" loading="lazy" decoding="async" alt="Thực đơn Cơm Niêu Ngói Xưa — trang 17"></figure>
+<figure class="pg" id="s18" data-page="18" style="background-image:url(data:image/webp;base64,UklGRuwAAABXRUJQVlA4IOAAAACQBQCdASoUACAAPwFsrU6rJiQiMAgBYCAJQBhQO4FwlMmkV46a4qHk0+Vb9h+SA76qJSHiMAD+3xskcYxy14r67mr+tQxnQuxvAGmDfy4rB4DPnHgCwtCdjRQaVAS81g7hYQstWFYHkK/W2ev9TZO9Lkc23fFIiViS0DNI7Hvb8CT7rslsM5Z55jQC8RjbHgxDZYmZgBlRJlzw6kLN/gW3xMTFiWYw9cxcYiC5RCqnib1w4oRkyVYfMmRjuDuv6lV6aW3bu1hNkwbuduUJsFy/aovem/d4riTaSCqNLKBAAA==)"><img src="pages/w800/18.webp" srcset="pages/w800/18.webp 800w, pages/w1400/18.webp 1400w" sizes="(max-width: 940px) 100vw, 900px" width="1400" height="2210" loading="lazy" decoding="async" alt="Thực đơn Cơm Niêu Ngói Xưa — trang 18"></figure>
+<figure class="pg" id="s19" data-page="19" style="background-image:url(data:image/webp;base64,UklGRvIAAABXRUJQVlA4IOYAAABQBQCdASoUACAAPwFqrE6rJiQiMAgBYCAJQAECBxAuHxj3KXXpyTZNYUyKkdeJa7C8kgAA/t8ba6v6Yo6SPP2vSnHPjEokIL8zbKk+ZjSZZCdWTLw9MC/RWdABEfBUoUGboFAoHz/PNniP9zeDlcYimYSTxBz3Y5Mgy929z6E3ZzeNuPlzauGezOclblI1nGuf30NemeoR66vqWjXiObXRA2cmv3zc25z52kixZVbkfgLbfQk0FqZWUgNp8TzfrIbdsTJFwS8o+5888Fd5fq1CoBVDKfadKLjSLNkzo2MtCCl0pYAAAA==)"><img src="pages/w800/19.webp" srcset="pages/w800/19.webp 800w, pages/w1400/19.webp 1400w" sizes="(max-width: 940px) 100vw, 900px" width="1400" height="2210" loading="lazy" decoding="async" alt="Thực đơn Cơm Niêu Ngói Xưa — trang 19"></figure>
+<figure class="pg" id="s20" data-page="20" style="background-image:url(data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAACQAwCdASoUACAAPwF2sVQrJqQjKAgBYCAJZQAAPPR7BRTw8t2oAP7uKf1eJ898e31Zh9ygM/Xtk7X9eqq1EYCVL7R2tNSjefXwfNym/G/n0QAA)"><img src="pages/w800/20.webp" srcset="pages/w800/20.webp 800w, pages/w1400/20.webp 1400w" sizes="(max-width: 940px) 100vw, 900px" width="1400" height="2210" loading="lazy" decoding="async" alt="Thực đơn Cơm Niêu Ngói Xưa — trang 20"></figure>
+<figure class="pg" data-page="21" style="background-image:url(data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAQBACdASoUACAAPwFyrFGrJqOiqA1RYCAJZwAAKc/HrUKhTvYkn1OoAAD+3x1AiHkNsfoPoza87HpSfr7utUq3i2iNuAhKw7s+oYc2KhhP2KAA)"><img src="pages/w800/21.webp" srcset="pages/w800/21.webp 800w, pages/w1400/21.webp 1400w" sizes="(max-width: 940px) 100vw, 900px" width="1400" height="2210" loading="lazy" decoding="async" alt="Thực đơn Cơm Niêu Ngói Xưa — trang 21"></figure>
+<figure class="pg" id="s22" data-page="22" style="background-image:url(data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAABQAwCdASoUACAAPwF2s1OrJySiqAgBYCAJZQDLLBaiGSVVcAD+4ka/oV3Z8Rdn+tcrVpMPYVafblTt7cP/o4XgAAA=)"><img src="pages/w800/22.webp" srcset="pages/w800/22.webp 800w, pages/w1400/22.webp 1400w" sizes="(max-width: 940px) 100vw, 900px" width="1400" height="2210" loading="lazy" decoding="async" alt="Thực đơn Cơm Niêu Ngói Xưa — trang 22"></figure>
+</main>
+
+<footer>
+  <strong>Cơm Niêu Ngói Xưa</strong>
+  LK 01-02, Lô 07 Hồng Tiến, Long Biên, Hà Nội<br>
+  Giờ đón khách: 10:00 – 22:00 (Thứ Hai – Chủ Nhật)<br>
+  Hotline: <a href="tel:+84913597236">0913 597 236</a>
+</footer>
+
+<div class="cta">
+  <a class="book" href="tel:+84913597236" aria-label="Gọi đặt bàn 0913 597 236">
+    <svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.4.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.4 0 .7-.2 1l-2.3 2.2z"/></svg>
+    Đặt bàn
+  </a>
+  <a class="msg" href="https://m.me/363600883502992" target="_blank" rel="noopener" aria-label="Nhắn tin qua Messenger">
+    <svg viewBox="0 0 24 24"><path d="M12 2C6.3 2 2 6.2 2 11.8c0 3 1.3 5.6 3.5 7.4v3.6l3.2-1.8c.9.3 1.8.4 2.8.4 5.7 0 10-4.2 10-9.8S17.7 2 12 2zm1 13.2-2.6-2.7-5 2.7 5.5-5.8 2.6 2.7 4.9-2.7-5.4 5.8z"/></svg>
+    Nhắn tin
+  </a>
+</div>
+
+<script>
+(function(){
+  var bar=document.getElementById('bar'),count=document.getElementById('count'),
+      total=22,pages=document.querySelectorAll('.pg'),cur=0,tick=false;
+
+  document.querySelectorAll('.pg img').forEach(function(img){
+    if(img.complete) img.classList.add('on');
+    else img.addEventListener('load',function(){img.classList.add('on')},{once:true});
+  });
+
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        if(e.isIntersecting){
+          var n=+e.target.dataset.page;
+          if(n!==cur){cur=n;count.textContent=String(n).padStart(2,'0')+' / '+total;}
+        }
+      });
+    },{rootMargin:'-45% 0px -45% 0px'});
+    pages.forEach(function(p){io.observe(p)});
+  }
+
+  function draw(){
+    var h=document.documentElement.scrollHeight-window.innerHeight;
+    bar.style.width=(h>0?(window.scrollY/h)*100:0)+'%';
+    tick=false;
+  }
+  addEventListener('scroll',function(){
+    if(!tick){requestAnimationFrame(draw);tick=true;}
+  },{passive:true});
+  draw();
+})();
+</script>
+</body>
+</html>
